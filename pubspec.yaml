@@ -1,0 +1,61 @@
+name: ezl_app
+description: "no money no Pho bo 2 trung tran"
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^9.1.1
+
+  # comparing dart objects
+  equatable: ^2.0.7 # for value equality
+
+  #server locator
+  get_it: ^8.2.0
+
+  # dateFormat
+  intl: ^0.20.2
+
+  # Database
+  floor: ^1.5.0 # SQLite abstraction
+
+  # make requests to api
+  retrofit: ^4.7.0
+
+  # Hooks
+  flutter_hooks: ^0.21.0
+
+  #chached network image
+  cached_network_image: ^3.2.3 # for image network caching in RAM and disk
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+        - asset: assets/fonts/Montserrat-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Montserrat-Medium.ttf
+          weight: 500
