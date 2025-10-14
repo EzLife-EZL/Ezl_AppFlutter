@@ -1,0 +1,3 @@
+usecase: logic cho các hàm được sử dụng trong projects
+chủ yếu là các logic trong tương tác của người dùng với ứng dụng
+vd: signup, signin, ....

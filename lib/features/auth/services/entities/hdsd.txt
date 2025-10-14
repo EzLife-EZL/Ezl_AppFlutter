@@ -1,0 +1,1 @@
+entities: nơi setup kiểu dữ liệu của đối tượng cần get or post 

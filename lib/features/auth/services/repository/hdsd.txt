@@ -1,0 +1,1 @@
+repository ( repository interface): định nghĩa các thuộc tính và phương thức cần thiết

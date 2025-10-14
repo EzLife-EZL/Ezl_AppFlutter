@@ -1,0 +1,9 @@
+bloc: quản lý trạng thái, vd như bloc, event, state
+local: folder chưa các phần quản lý trạng thái trong khi hoạt động ở chế độ lưu trữ trên thiết bị
+    - bloc: 
+    - event:
+    - state:
+remote: folder chưa các phần quản lý trạng thái trong khi hoạt động ở chế độ có wifi, sử dụng database trực tiếp
+    - bloc: 
+    - event:
+    - state:
